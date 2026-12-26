@@ -1,0 +1,186 @@
+[
+  {
+    "name": "Fabric needed",
+    "unit": "metres",
+    "fields": [
+      {
+        "label": "Pattern length (m)",
+        "default": 1.8
+      },
+      {
+        "label": "Waste (%) ",
+        "default": 12.0
+      }
+    ],
+    "expr": "a*(1+b/100)"
+  },
+  {
+    "name": "Fabric cost",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "Metres",
+        "default": 2.1
+      },
+      {
+        "label": "Price (\u20ac/m)",
+        "default": 14.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Seam allowance total",
+    "unit": "cm",
+    "fields": [
+      {
+        "label": "Seams",
+        "default": 8.0
+      },
+      {
+        "label": "Allowance (cm)",
+        "default": 1.5
+      }
+    ],
+    "expr": "a*b*2"
+  },
+  {
+    "name": "Thread needed",
+    "unit": "metres",
+    "fields": [
+      {
+        "label": "Seam length (m)",
+        "default": 9.0
+      },
+      {
+        "label": "Factor",
+        "default": 3.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Button spacing",
+    "unit": "cm",
+    "fields": [
+      {
+        "label": "Placket (cm)",
+        "default": 42.0
+      },
+      {
+        "label": "Buttons",
+        "default": 7.0
+      }
+    ],
+    "expr": "a/(b+1)"
+  },
+  {
+    "name": "Hem circumference",
+    "unit": "cm",
+    "fields": [
+      {
+        "label": "Waist (cm)",
+        "default": 78.0
+      },
+      {
+        "label": "Flare factor",
+        "default": 1.6
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Elastic length",
+    "unit": "cm",
+    "fields": [
+      {
+        "label": "Waist (cm)",
+        "default": 78.0
+      },
+      {
+        "label": "Stretch reduction (%) ",
+        "default": 12.0
+      }
+    ],
+    "expr": "a*(1-b/100)"
+  },
+  {
+    "name": "Stitch count",
+    "unit": "stitches",
+    "fields": [
+      {
+        "label": "Seam (cm)",
+        "default": 240.0
+      },
+      {
+        "label": "Stitches/cm",
+        "default": 4.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Project time",
+    "unit": "hours",
+    "fields": [
+      {
+        "label": "Cutting (h)",
+        "default": 1.0
+      },
+      {
+        "label": "Sewing (h)",
+        "default": 4.0
+      },
+      {
+        "label": "Finishing (h)",
+        "default": 1.5
+      }
+    ],
+    "expr": "a+b+c"
+  },
+  {
+    "name": "Zipper length guide",
+    "unit": "cm",
+    "fields": [
+      {
+        "label": "Opening (cm)",
+        "default": 36.0
+      },
+      {
+        "label": "Extra (cm)",
+        "default": 4.0
+      }
+    ],
+    "expr": "a+b"
+  },
+  {
+    "name": "Quilt squares",
+    "unit": "squares",
+    "fields": [
+      {
+        "label": "Width squares",
+        "default": 8.0
+      },
+      {
+        "label": "Height squares",
+        "default": 10.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Cost vs buy",
+    "unit": "\u20ac saved",
+    "fields": [
+      {
+        "label": "Buy price (\u20ac)",
+        "default": 90.0
+      },
+      {
+        "label": "Materials (\u20ac)",
+        "default": 38.0
+      }
+    ],
+    "expr": "a-b"
+  }
+]
